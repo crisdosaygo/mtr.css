@@ -1,43 +1,59 @@
 body, :root {
-  margin: 0;
-  background: silver;
+  background: white;
   font-family: sans-serif;
 }
 
-header {
-  position: absolute;
-  position: fixed;
-  z-index: 2;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  color: white;
-  font-size: 3.5em;
-  opacity: 0.3;
-  pointer-events: none;
-}
-
 main {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
-  width: 100%;
+  margin: 0.5em;
 }
 
-article.station {
+main a {
+}
+
+label.station {
+  width: 33.3%;
+  height: 33.3%;
+  position: relative;
+  max-width: 100px;
+  max-height: 100px;
+  display: flex;
+  flex-direction: column;
   box-sizing: border-box;
-  width: calc(33.3vw - 6px);
-  height: calc(33.3vw - 6px);
-  background: blue;
-  text-transform: capitalize;
-  line-height: calc(33.3vw - 6px);
-  text-align: center;
+  justify-content: center;
+  font-size: smaller;
 }
 
-article.station span.name {
-  color: white;
-  background: black;
+label.station p {
+  text-align: center;
+  display: none;
+}
+
+input[type="checkbox"] {
+  display: none;
+}
+input[type="checkbox"]:checked ~ p {
+  display: block;
+}
+
+span.color,
+span.name {
+  color: #eee;
+  background: #222;
   padding: 0.2em;
   border-radius: 0.2em;
 }
+
+span.name {
+  text-transform: capitalize;
+}
+
+span.color {
+  font-family: monospace;
+}
+
+
 
 
